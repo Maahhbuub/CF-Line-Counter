@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "CF-Output-Line-Counter",
   "version": "1.0.0",
-  "description": "Displays line numbers on hover in Codeforces output fields to help with problem-solving.",
+  "description": "Highlights matching test cases in Codeforces sample inputs and outputs on hover.",
   "permissions": [
     "activeTab"
   ],
@@ -16,9 +16,6 @@
       ],
       "js": [
         "content.js"
-      ],
-      "css": [
-        "style.css"
       ]
     }
   ],
